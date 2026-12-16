@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/stefka.eu.ico",
     "slug": "stefka-eu",
     "status": "down",
-    "uptime": "59.99%",
-    "uptimeDay": "99.31%",
-    "uptimeWeek": "89.33%",
-    "uptimeMonth": "80.49%",
+    "uptime": "59.97%",
+    "uptimeDay": "59.57%",
+    "uptimeWeek": "86.54%",
+    "uptimeMonth": "79.67%",
     "uptimeYear": "58.03%",
     "time": 1219,
     "timeDay": 408,
-    "timeWeek": 755,
-    "timeMonth": 1030,
-    "timeYear": 1329,
+    "timeWeek": 786,
+    "timeMonth": 1037,
+    "timeYear": 1330,
     "dailyMinutesDown": {
       "2026-05-06": 69,
       "2026-05-05": 1440,
@@ -204,7 +204,7 @@
       "2026-12-09": 916,
       "2026-12-08": 20,
       "2026-12-11": 274,
-      "2026-12-16": 10
+      "2026-12-16": 582
     }
   },
   {
@@ -213,15 +213,15 @@
     "icon": "https://forgejo.stefka.eu/assets/img/logo.svg",
     "slug": "forgejo",
     "status": "down",
-    "uptime": "83.11%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "89.48%",
-    "uptimeMonth": "75.31%",
-    "uptimeYear": "83.11%",
+    "uptime": "82.96%",
+    "uptimeDay": "59.90%",
+    "uptimeWeek": "86.63%",
+    "uptimeMonth": "74.48%",
+    "uptimeYear": "82.96%",
     "time": 1068,
     "timeDay": 0,
-    "timeWeek": 609,
-    "timeMonth": 668,
+    "timeWeek": 625,
+    "timeMonth": 664,
     "timeYear": 1068,
     "dailyMinutesDown": {
       "2026-05-14": 27,
@@ -293,7 +293,7 @@
       "2026-12-06": 1440,
       "2026-12-09": 913,
       "2026-12-11": 269,
-      "2026-12-16": 5
+      "2026-12-16": 577
     }
   },
   {
@@ -302,15 +302,15 @@
     "icon": "https://opengist.stefka.eu/assets/opengist-85b89b9c.svg",
     "slug": "opengist",
     "status": "down",
-    "uptime": "98.62%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "89.62%",
-    "uptimeMonth": "80.95%",
-    "uptimeYear": "96.51%",
+    "uptime": "98.58%",
+    "uptimeDay": "60.24%",
+    "uptimeWeek": "86.73%",
+    "uptimeMonth": "80.11%",
+    "uptimeYear": "96.40%",
     "time": 1296,
     "timeDay": 0,
-    "timeWeek": 1166,
-    "timeMonth": 1191,
+    "timeWeek": 1167,
+    "timeMonth": 1193,
     "timeYear": 1345,
     "dailyMinutesDown": {
       "2025-12-31": 50,
@@ -373,7 +373,7 @@
       "2026-12-09": 908,
       "2026-12-08": 10,
       "2026-12-11": 264,
-      "2026-12-16": 0
+      "2026-12-16": 573
     }
   }
 ]
