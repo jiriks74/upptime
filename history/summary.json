@@ -4,17 +4,17 @@
     "url": "https://stefka.eu",
     "icon": "https://icons.duckduckgo.com/ip3/stefka.eu.ico",
     "slug": "stefka-eu",
-    "status": "up",
-    "uptime": "59.99%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "84.66%",
-    "uptimeMonth": "79.17%",
-    "uptimeYear": "58.36%",
-    "time": 1222,
-    "timeDay": 959,
-    "timeWeek": 896,
-    "timeMonth": 1047,
-    "timeYear": 1331,
+    "status": "down",
+    "uptime": "60.01%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "86.90%",
+    "uptimeMonth": "79.14%",
+    "uptimeYear": "58.55%",
+    "time": 1223,
+    "timeDay": 758,
+    "timeWeek": 863,
+    "timeMonth": 1024,
+    "timeYear": 1332,
     "dailyMinutesDown": {
       "2026-05-06": 69,
       "2026-05-05": 1440,
@@ -202,7 +202,8 @@
       "2026-12-09": 916,
       "2026-12-08": 20,
       "2026-12-11": 274,
-      "2026-12-16": 1310
+      "2026-12-16": 1310,
+      "2026-12-18": 10
     }
   },
   {
@@ -210,17 +211,17 @@
     "url": "https://forgejo.stefka.eu",
     "icon": "https://forgejo.stefka.eu/assets/img/logo.svg",
     "slug": "forgejo",
-    "status": "up",
-    "uptime": "82.86%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "84.71%",
-    "uptimeMonth": "73.97%",
-    "uptimeYear": "82.86%",
-    "time": 1066,
-    "timeDay": 667,
-    "timeWeek": 657,
-    "timeMonth": 663,
-    "timeYear": 1066,
+    "status": "down",
+    "uptime": "82.92%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "87.00%",
+    "uptimeMonth": "73.96%",
+    "uptimeYear": "82.92%",
+    "time": 1065,
+    "timeDay": 601,
+    "timeWeek": 655,
+    "timeMonth": 662,
+    "timeYear": 1065,
     "dailyMinutesDown": {
       "2026-05-14": 27,
       "2026-05-22": 162,
@@ -291,7 +292,8 @@
       "2026-12-06": 1440,
       "2026-12-09": 913,
       "2026-12-11": 269,
-      "2026-12-16": 1305
+      "2026-12-16": 1305,
+      "2026-12-18": 5
     }
   },
   {
@@ -299,17 +301,17 @@
     "url": "https://opengist.stefka.eu",
     "icon": "https://opengist.stefka.eu/assets/opengist-85b89b9c.svg",
     "slug": "opengist",
-    "status": "up",
-    "uptime": "98.53%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "84.75%",
+    "status": "down",
+    "uptime": "98.54%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "87.09%",
     "uptimeMonth": "79.58%",
     "uptimeYear": "96.27%",
-    "time": 1297,
-    "timeDay": 1203,
-    "timeWeek": 1213,
+    "time": 1298,
+    "timeDay": 1037,
+    "timeWeek": 1195,
     "timeMonth": 1186,
-    "timeYear": 1347,
+    "timeYear": 1348,
     "dailyMinutesDown": {
       "2025-12-31": 50,
       "2026-02-15": 777,
@@ -371,7 +373,8 @@
       "2026-12-09": 908,
       "2026-12-08": 10,
       "2026-12-11": 264,
-      "2026-12-16": 1301
+      "2026-12-16": 1301,
+      "2026-12-18": 0
     }
   }
 ]
