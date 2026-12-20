@@ -6,12 +6,12 @@
     "slug": "stefka-eu",
     "status": "down",
     "uptime": "60.06%",
-    "uptimeDay": "99.32%",
-    "uptimeWeek": "86.42%",
-    "uptimeMonth": "80.34%",
+    "uptimeDay": "96.09%",
+    "uptimeWeek": "85.96%",
+    "uptimeMonth": "80.24%",
     "uptimeYear": "58.89%",
     "time": 1224,
-    "timeDay": 654,
+    "timeDay": 604,
     "timeWeek": 806,
     "timeMonth": 1006,
     "timeYear": 1333,
@@ -202,7 +202,7 @@
       "2026-12-11": 274,
       "2026-12-16": 1310,
       "2026-12-18": 49,
-      "2026-12-20": 10
+      "2026-12-20": 56
     }
   },
   {
@@ -211,13 +211,13 @@
     "icon": "https://forgejo.stefka.eu/assets/img/logo.svg",
     "slug": "forgejo",
     "status": "down",
-    "uptime": "83.00%",
-    "uptimeDay": "99.65%",
-    "uptimeWeek": "86.56%",
-    "uptimeMonth": "75.16%",
-    "uptimeYear": "83.00%",
+    "uptime": "82.99%",
+    "uptimeDay": "96.42%",
+    "uptimeWeek": "86.10%",
+    "uptimeMonth": "75.05%",
+    "uptimeYear": "82.99%",
     "time": 1061,
-    "timeDay": 555,
+    "timeDay": 494,
     "timeWeek": 626,
     "timeMonth": 648,
     "timeYear": 1061,
@@ -293,7 +293,7 @@
       "2026-12-11": 269,
       "2026-12-16": 1305,
       "2026-12-18": 44,
-      "2026-12-20": 5
+      "2026-12-20": 52
     }
   },
   {
@@ -302,13 +302,13 @@
     "icon": "https://opengist.stefka.eu/assets/opengist-85b89b9c.svg",
     "slug": "opengist",
     "status": "down",
-    "uptime": "98.54%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "86.71%",
-    "uptimeMonth": "80.78%",
-    "uptimeYear": "96.26%",
+    "uptime": "98.53%",
+    "uptimeDay": "96.75%",
+    "uptimeWeek": "86.25%",
+    "uptimeMonth": "80.68%",
+    "uptimeYear": "96.25%",
     "time": 1298,
-    "timeDay": 923,
+    "timeDay": 882,
     "timeWeek": 1093,
     "timeMonth": 1170,
     "timeYear": 1348,
@@ -375,7 +375,7 @@
       "2026-12-11": 264,
       "2026-12-16": 1301,
       "2026-12-18": 39,
-      "2026-12-20": 0
+      "2026-12-20": 47
     }
   }
 ]
