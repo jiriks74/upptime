@@ -4,17 +4,17 @@
     "url": "https://stefka.eu",
     "icon": "https://icons.duckduckgo.com/ip3/stefka.eu.ico",
     "slug": "stefka-eu",
-    "status": "down",
-    "uptime": "60.15%",
-    "uptimeDay": "64.90%",
-    "uptimeWeek": "79.57%",
-    "uptimeMonth": "79.71%",
+    "status": "up",
+    "uptime": "60.14%",
+    "uptimeDay": "43.18%",
+    "uptimeWeek": "76.57%",
+    "uptimeMonth": "79.00%",
     "uptimeYear": "60.41%",
-    "time": 1235,
-    "timeDay": 770,
-    "timeWeek": 754,
-    "timeMonth": 970,
-    "timeYear": 1344,
+    "time": 1236,
+    "timeDay": 754,
+    "timeWeek": 753,
+    "timeMonth": 968,
+    "timeYear": 1345,
     "dailyMinutesDown": {
       "2026-05-06": 69,
       "2026-05-05": 1440,
@@ -202,7 +202,7 @@
       "2026-12-24": 589,
       "2026-12-25": 463,
       "2026-12-26": 82,
-      "2026-12-27": 506
+      "2026-12-27": 819
     }
   },
   {
@@ -210,17 +210,17 @@
     "url": "https://forgejo.stefka.eu",
     "icon": "https://forgejo.stefka.eu/assets/img/logo.svg",
     "slug": "forgejo",
-    "status": "down",
-    "uptime": "82.72%",
-    "uptimeDay": "65.57%",
-    "uptimeWeek": "80.05%",
-    "uptimeMonth": "74.57%",
-    "uptimeYear": "82.72%",
-    "time": 1051,
-    "timeDay": 599,
-    "timeWeek": 634,
-    "timeMonth": 634,
-    "timeYear": 1051,
+    "status": "up",
+    "uptime": "82.64%",
+    "uptimeDay": "43.85%",
+    "uptimeWeek": "77.05%",
+    "uptimeMonth": "73.86%",
+    "uptimeYear": "82.64%",
+    "time": 1050,
+    "timeDay": 598,
+    "timeWeek": 632,
+    "timeMonth": 633,
+    "timeYear": 1050,
     "dailyMinutesDown": {
       "2026-05-14": 27,
       "2026-05-22": 162,
@@ -300,7 +300,7 @@
       "2026-12-24": 579,
       "2026-12-25": 453,
       "2026-12-26": 77,
-      "2026-12-27": 496
+      "2026-12-27": 809
     }
   },
   {
@@ -308,15 +308,15 @@
     "url": "https://opengist.stefka.eu",
     "icon": "https://opengist.stefka.eu/assets/opengist-85b89b9c.svg",
     "slug": "opengist",
-    "status": "down",
-    "uptime": "98.47%",
-    "uptimeDay": "66.24%",
-    "uptimeWeek": "80.53%",
-    "uptimeMonth": "80.24%",
-    "uptimeYear": "95.91%",
+    "status": "up",
+    "uptime": "98.45%",
+    "uptimeDay": "44.52%",
+    "uptimeWeek": "77.53%",
+    "uptimeMonth": "79.53%",
+    "uptimeYear": "95.85%",
     "time": 1303,
-    "timeDay": 1058,
-    "timeWeek": 1137,
+    "timeDay": 1078,
+    "timeWeek": 1123,
     "timeMonth": 1146,
     "timeYear": 1353,
     "dailyMinutesDown": {
@@ -386,7 +386,7 @@
       "2026-12-24": 569,
       "2026-12-25": 443,
       "2026-12-26": 72,
-      "2026-12-27": 486
+      "2026-12-27": 799
     }
   }
 ]
